@@ -34,6 +34,36 @@
   </header>
 
   <main>
+    <section class="hero">
+      <div>
+        <h1>Hungry? Order in.</h1>
+        <p>Find biryani, pizza, thali and more from restaurants in your city.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <section>
+        <h2 class="section-title">What are you craving?</h2>
+        <div class="cuisines" id="cuisine-list"></div>
+      </section>
+
+      <div class="filters">
+        <button type="button" class="filter-btn" data-filter="rating" aria-pressed="false">
+          <i class="fa-solid fa-star" aria-hidden="true"></i> Rating 4.0+
+        </button>
+        <button type="button" class="filter-btn" data-filter="veg" aria-pressed="false">
+          <i class="fa-solid fa-leaf" aria-hidden="true"></i> Pure Veg
+        </button>
+        <button type="button" class="filter-btn" data-filter="fast" aria-pressed="false">
+          <i class="fa-solid fa-bolt" aria-hidden="true"></i> Fast Delivery
+        </button>
+      </div>
+
+      <section>
+        <h2 class="section-title" id="results-title">Restaurants</h2>
+        <div class="restaurant-grid" id="restaurant-grid"></div>
+      </section>
+    </div>
   </main>
 
   <footer class="site-footer">
